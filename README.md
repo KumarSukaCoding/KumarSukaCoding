@@ -29,7 +29,7 @@
 
 ```yaml
 name       : Qumara Rezky
-status     : SMK Student — Open for Internship
+status     : SMK Negeri 10 Semarang Student — Open for Internship
 location   : Indonesia 🇮🇩
 interests  : Front-End Development · UI/UX Design · Data Management
 learning   : React JS · Advanced CSS · Data Analytics
