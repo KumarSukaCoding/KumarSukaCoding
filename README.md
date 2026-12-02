@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Qumara%20Rezky&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Developer%20%7C%20UI%2FUX%20Enthusiast%20%7C%20Data%20Management&descSize=16&descAlignY=60&descColor=a8d8ea&animation=fadeIn" />
@@ -16,10 +17,9 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit%20Now-58A6FF?style=for-the-badge&logoColor=white)](https://kumarsukacoding.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit%20Now-58A6FF?style=for-the-badge&logoColor=white)](https://portoqumara.page.gd/)
 [![GitHub](https://img.shields.io/badge/GitHub-KumarSukaCoding-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KumarSukaCoding)
 [![Gmail](https://img.shields.io/badge/Gmail-qumararezky@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:qumararezky@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 
 </div>
 
@@ -33,14 +33,13 @@ status     : SMK Student — Open for Internship
 location   : Indonesia 🇮🇩
 interests  : Front-End Development · UI/UX Design · Data Management
 learning   : React JS · Advanced CSS · Data Analytics
-portfolio  : https://portoqumara.page.gd/?i=1
+portfolio  : https://portoqumara.page.gd/
 quote      : "Keep Learning, Keep Building, Keep Growing."
 ```
 
 <br/>
 
-I enjoy crafting **modern, responsive, and user-friendly** web interfaces using
-the latest web technologies — and I'm always eager to learn and grow in the tech world.
+I enjoy crafting **modern, responsive, and user-friendly** web interfaces using the latest web technologies — and I'm always eager to learn and grow in the tech world.
 
 ---
 
@@ -49,16 +48,19 @@ the latest web technologies — and I'm always eager to learn and grow in the te
 <div align="center">
 
 ### 💻 Front-End Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### 🎨 Design Tools
+
 ![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ### 📊 Productivity & Database
+
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Microsoft Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
@@ -81,7 +83,7 @@ the latest web technologies — and I'm always eager to learn and grow in the te
 
 </div>
 
-> 💡 See all projects on my **[Portfolio →](https://portoqumara.page.gd/?i=1)**
+> 💡 See all projects on my **[Portfolio →](https://portoqumara.page.gd/)**
 
 ---
 
